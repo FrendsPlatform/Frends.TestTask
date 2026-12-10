@@ -1,9 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-
     <PropertyGroup>
         <TargetFramework>net8.0</TargetFramework>
         <LangVersion>latest</LangVersion>
-        <Version>1.1.1</Version>
+        <Version>1.0.0</Version>
         <Authors>Frends</Authors>
         <Copyright>Frends</Copyright>
         <Company>Frends</Company>
@@ -11,17 +10,15 @@
         <PackageTags>Frends</PackageTags>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
-        <Description>This is not a proper Frends task, it is only for testing build and publish pipelines.</Description>
+        <Description>This task does nothing</Description>
         <PackageProjectUrl>https://frends.com/</PackageProjectUrl>
-        <RepositoryUrl>https://github.com/FrendsPlatform/Frends.TestTask/tree/main/Frends.TestTask.DoNothing</RepositoryUrl>
+        <RepositoryUrl>https://github.com/FrendsPlatform/Frends.Foobar/tree/main/Frends.Foobar.DummyExecute</RepositoryUrl>
         <Nullable>disable</Nullable>
-        <NoWarn>
-            CS1591, <!-- StyleCop SA1602 already enforces documentation for enum members -->
-        </NoWarn>
+        <ImplicitUsings>enable</ImplicitUsings>
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="StyleCop.Analyzers" Version="1.2.0-beta.556">
+        <PackageReference Include="StyleCop.Analyzers" Version="1.3.180">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
@@ -32,18 +29,16 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Content Include="migration.json" PackagePath="/" Pack="true"/>
-        <Content Include="../CHANGELOG.md" PackagePath="/" Pack="true"/>
-        <Content Include="FrendsTaskMetadata.json"
-                 Pack="true"
-                 PackagePath="/"
-                 CopyToOutputDirectory="PreserveNewest"/>
-        <AdditionalFiles Include="FrendsTaskMetadata.json"/>
+        <InternalsVisibleTo Include="Frends.Foobar.DummyExecute.Tests" />
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
+        <Content Include="migration.json" PackagePath="/" Pack="true"/>
+        <Content Include="../CHANGELOG.md" PackagePath="/" Pack="true"/>
+		<Content Include="FrendsTaskMetadata.json"
+				 Pack="true"
+				 PackagePath="/"
+				 CopyToOutputDirectory="PreserveNewest" />
+		<AdditionalFiles Include="FrendsTaskMetadata.json" />
     </ItemGroup>
-
 </Project>
-
