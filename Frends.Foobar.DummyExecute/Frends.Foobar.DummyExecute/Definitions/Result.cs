@@ -1,7 +1,7 @@
-﻿namespace Frends.TestTask.DoNothing.Definitions;
+﻿namespace Frends.Foobar.DummyExecute.Definitions;
 
 /// <summary>
-/// Result class for the DoNothing task.
+/// Result of the task.
 /// </summary>
 public class Result
 {
@@ -10,6 +10,12 @@ public class Result
     /// </summary>
     /// <example>true</example>
     public bool Success { get; set; }
+
+    /// <summary>
+    /// Input string repeated the specified number of times.
+    /// </summary>
+    /// <example>foobar,foobar</example>
+    public string Output { get; set; }
 
     /// <summary>
     /// Error that occurred during task execution.

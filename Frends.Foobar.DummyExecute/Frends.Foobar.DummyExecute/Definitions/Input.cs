@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
 using System.ComponentModel.DataAnnotations;
 
-namespace Frends.TestTask.DoNothing.Definitions;
+namespace Frends.Foobar.DummyExecute.Definitions;
 
 /// <summary>
 /// Essential parameters.

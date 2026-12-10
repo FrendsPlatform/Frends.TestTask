@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace Frends.TestTask.DoNothing.Definitions;
+namespace Frends.Foobar.DummyExecute.Definitions;
 
 /// <summary>
 /// Error that occurred during the task.
@@ -17,5 +15,6 @@ public class Error
     /// Additional information about the error.
     /// </summary>
     /// <example>object { Exception AdditionalInfo }</example>
+    // TODO: Add task specific additional information. Strong typing is recommended when reasonable.
     public Exception AdditionalInfo { get; set; }
 }
