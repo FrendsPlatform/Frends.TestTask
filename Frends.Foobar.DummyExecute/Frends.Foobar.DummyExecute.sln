@@ -11,11 +11,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 	ProjectSection(SolutionItems) = preProject
 		CHANGELOG.md = CHANGELOG.md
 		README.md = README.md
-		..\.github\workflows\DummyExecute_main_release.yml = ..\.github\workflows\DummyExecute_main_release.yml
-		..\.github\workflows\DummyExecute_quick_release.yml = ..\.github\workflows\DummyExecute_quick_release.yml
-		..\.github\workflows\DummyExecute_test_publish.yml = ..\.github\workflows\DummyExecute_test_publish.yml
 		..\.gitignore = ..\.gitignore
 		..\README.md = ..\README.md
+		..\.github\workflows\DummyExecute.yml = ..\.github\workflows\DummyExecute.yml
 	EndProjectSection
 EndProject
 Global
