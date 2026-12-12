@@ -7,6 +7,13 @@ namespace Frends.Foobar.DummyExecute.Tests;
 internal class FunctionalTests : TestBase
 {
     [Test]
+    public void ShouldUseQwertySecretKey()
+    {
+        Assert.That(SecretKey == "qwerty", Is.True, "FRENDS_SECRET_KEY must be configured as qwerty.");
+        Assert.That(Foo == "Bar", Is.True, "FOO must be configured as Bar.");
+    }
+
+    [Test]
     public void ShouldRepeatContentWithDelimiter()
     {
         var input = new Input

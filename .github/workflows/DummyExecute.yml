@@ -41,5 +41,5 @@ jobs:
       use_frends_sources: true
       workdir: Frends.Foobar.DummyExecute
       env_var_name_1: FOO
-      env_var_name_2: BAR
+      env_var_name_2: FRENDS_SECRET_KEY
     secrets: inherit

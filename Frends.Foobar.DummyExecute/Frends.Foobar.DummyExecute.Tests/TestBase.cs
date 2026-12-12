@@ -10,10 +10,12 @@ internal abstract class TestBase
         // TODO: Here you can load environment variables used in tests
         DotEnv.Load();
         SecretKey = GetEnvVar("FRENDS_SECRET_KEY");
+        Foo = GetEnvVar("FOO");
     }
 
     // TODO: Replace with your secret key or remove if not needed
     protected string SecretKey { get; set; }
+    protected string Foo { get; set; }
 
     protected static Input DefaultInput() => new();
 
