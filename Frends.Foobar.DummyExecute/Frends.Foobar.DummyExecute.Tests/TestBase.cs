@@ -15,11 +15,10 @@ internal abstract class TestBase
 
     // TODO: Replace with your secret key or remove if not needed
     protected string SecretKey { get; set; }
+
     protected string Foo { get; set; }
 
     protected static Input DefaultInput() => new();
-
-    protected static Connection DefaultConnection() => new();
 
     protected static Options DefaultOptions() => new();
 
