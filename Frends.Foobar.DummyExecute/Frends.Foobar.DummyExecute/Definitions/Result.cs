@@ -1,4 +1,4 @@
-﻿namespace Frends.Foobar.DummyExecute.Definitions;
+namespace Frends.Foobar.DummyExecute.Definitions;
 
 /// <summary>
 /// Result of the task.
