@@ -1,4 +1,4 @@
-﻿using System.ComponentModel;
+using System.ComponentModel;
 using Frends.Foobar.DummyExecute.Definitions;
 using Frends.Foobar.DummyExecute.Helpers;
 
