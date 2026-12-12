@@ -38,4 +38,40 @@ internal class FunctionalTests : TestBase
 
         Assert.That(result.Output, Is.EqualTo("foobar, foobar, foobar"));
     }
+
+    [Test]
+    public void ShouldReturnFailedResultWhenRepeatIsNegativeAndThrowIsDisabled()
+    {
+        var input = new Input { Content = "foobar", Repeat = -1 };
+        var options = new Options { Delimiter = ",", ThrowErrorOnFailure = false, ErrorMessageOnFailure = "Custom" };
+
+        var result = Foobar.DummyExecute(input, DefaultConnection(), options, CancellationToken.None);
+
+        Assert.That(result.Success, Is.False);
+        Assert.That(result.Error.Message, Is.EqualTo("Custom: Repeat count cannot be negative."));
+    }
+
+    [Test]
+    public void ShouldThrowWhenRepeatIsNegativeAndThrowIsEnabled()
+    {
+        var input = new Input { Content = "foobar", Repeat = -1 };
+        var options = new Options { Delimiter = ",", ThrowErrorOnFailure = true };
+
+        var ex = Assert.Throws<Exception>(
+            () => Foobar.DummyExecute(input, DefaultConnection(), options, CancellationToken.None));
+
+        Assert.That(ex.Message, Is.EqualTo("Repeat count cannot be negative."));
+    }
+
+    [Test]
+    public void ShouldThrowWhenCancelled()
+    {
+        var input = new Input { Content = "foobar", Repeat = 1 };
+        var options = new Options { Delimiter = "," };
+        using var cts = new CancellationTokenSource();
+        cts.Cancel();
+
+        Assert.Throws<OperationCanceledException>(
+            () => Foobar.DummyExecute(input, DefaultConnection(), options, cts.Token));
+    }
 }
